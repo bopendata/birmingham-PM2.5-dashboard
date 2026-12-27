@@ -83,20 +83,6 @@ Acknowledge EPA AQS, MODIS MAIAC and ECMWF/Copernicus ERA5-Land and ERA5 source 
 
 When using B-OPEN, cite the associated research manuscript and the specific dataset or software revision used, along with relevant original data providers.
 
-<<<<<<< HEAD
-
-## Citation
-
-If you use this dashboard, dataset, or any derived analytical products, please cite the associated research publication:
-
-> Jha, S., Devkota, A., Seth, Y., Jabin, A., Unnikrishnan, A., & Usmani, M. (2026). *B-OPEN: Birmingham Open-access Data Repository*. Under Review: AGU GeoHealth.
-
-Please cite the associated publication when using the datasets or analytical outputs from this project.
-
-## Contact
-
-For questions regarding the dashboard, datasets, methodology, or research project, please contact:
-=======
 > Jha, S., Devkota, A., Seth, Y., Jabin, A., Unnikrishnan, A., & Usmani, M. (2026). *B-OPEN: Birmingham Open-access Data Repository*. Manuscript under review at AGU GeoHealth (publication status as listed in the repository citation; update when a final citation is available).
 
 **Versioning:** For reproducible use, record the Git commit or release associated with the data and software used, and cite the archived release identifier or DOI when applicable.
@@ -104,18 +90,10 @@ For questions regarding the dashboard, datasets, methodology, or research projec
 ## Contact
 
 For questions regarding the dashboard, datasets, methodology or research project, please contact:
- (Update PM2.5 dashboard documentation and interface)
 
 **Dr. Avinash Unnikrishnan**  
 Fouad H. Fouad Endowed Professor and Chair  
 Department of Civil, Construction, and Environmental Engineering  
-
-The University of Alabama at Birmingham  
-
-- **Website:** [http://avinashu.com/](http://avinashu.com/)
-- **Email:** [aunnikri@uab.edu](mailto:aunnikri@uab.edu)
-- **Phone:** 205-934-1930
-
 The University of Alabama at Birmingham (UAB)
 
 - Website: [avinashu.com](https://avinashu.com/)
