@@ -121,4 +121,3 @@ The University of Alabama at Birmingham (UAB)
 - Website: [avinashu.com](https://avinashu.com/)
 - Email: [aunnikri@uab.edu](mailto:aunnikri@uab.edu)
 - Phone: 205-934-1930
->>>>>>> d9bd710 (Update PM2.5 dashboard documentation and interface)
